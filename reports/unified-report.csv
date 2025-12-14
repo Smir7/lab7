@@ -1,0 +1,8 @@
+Category,Tool,Severity,Item,Issue,Recommendation
+SAST,Semgrep,HIGH,app.py,Insecure deserialization,Replace pickle with json
+SAST,Semgrep,HIGH,app.py,Command injection,Remove shell=True parameter
+SAST,Semgrep,MEDIUM,app.py,Weak hash MD5,Use SHA-256 instead
+SAST,Checkov,HIGH,Dockerfile,Root user,Add non-root user
+SCA,Dependency-Check,CRITICAL,commons-httpclient:3.1,CVE-2012-5783,Update to Apache HttpClient 4.5+
+SCA,Dependency-Check,CRITICAL,groovy-all:2.1.6,CVE-2015-3253,Update to 3.0.7+
+SCA,Dependency-Check,CRITICAL,jackson-databind:2.4.6,Multiple CVEs,Update to 2.9.10.8+

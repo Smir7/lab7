@@ -1,0 +1,27 @@
+{
+  "report": {
+    "metadata": {
+      "title": "Unified Security Report - Lab 07",
+      "generated": "2025-12-14T19:45:11+00:00",
+      "project": "Vulnerable Application Assessment"
+    },
+    "summary": {
+      "sast": {
+        "findings": 1,
+        "tools": ["Semgrep", "Checkov"],
+        "status": "ISSUES_FOUND"
+      },
+      "sca": {
+        "vulnerabilities": 1,
+        "tools": ["OWASP Dependency-Check"],
+        "status": "VULNERABILITIES_FOUND"
+      },
+      "overall_risk": "HIGH"
+    },
+    "files": {
+      "html": "reports/unified-report.html",
+      "csv": "reports/unified-report.csv",
+      "json": "reports/unified-report.json"
+    }
+  }
+}
